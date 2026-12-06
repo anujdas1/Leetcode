@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/anujdas1/Leetcode/tree/master/0018-4sum) |
 | [0054-spiral-matrix](https://github.com/anujdas1/Leetcode/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/anujdas1/Leetcode/tree/master/0130-surrounded-regions) |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/anujdas1/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0542-01-matrix](https://github.com/anujdas1/Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/anujdas1/Leetcode/tree/master/0994-rotting-oranges) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/anujdas1/Leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/anujdas1/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/anujdas1/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -146,4 +148,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/anujdas1/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/anujdas1/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
